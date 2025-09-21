@@ -39,8 +39,5 @@ src/
 - Ứng dụng sử dụng Service Worker để cache file tĩnh và manifest để cài đặt như PWA.
 - Bạn có thể "Add to Home Screen" trên trình duyệt để sử dụng như app di động.
 
-## Đóng góp
-Mọi ý kiến đóng góp hoặc báo lỗi vui lòng gửi qua GitHub hoặc liên hệ trực tiếp.
-
 ---
 Made with ❤️ by Huyen Trang
